@@ -1,0 +1,41 @@
+id,lemma,language,sense,sample,verdict_round1,reason_round1,note_round1,verdict_round2,reason_round2,note_round2
+fr:sujet,sujet,fr,2,2,correct,,,correct,,
+fr:an,an,fr,1,2,correct,,"Minor: ""L'an est le temps..."" would usually be ""l'année"".",correct,,
+fr:morceau,morceau,fr,4,2,correct,,,correct,,
+fr:déchirer,déchirer,fr,3,2,incorrect,forced-word,"""Il faut déchirer la forêt"" is unnatural; this literary sense is used like ""un cri déchire le silence"", ""l'avion déchire le ciel"".",incorrect,forced-word,"« déchirer la forêt » pour la traverser n'est pas naturel; le sens s'emploie plutôt avec un bruit, un éclair (déchirer le silence, le ciel). translation_en 'tear' ne correspond pas à translation_es 'atravesar'."
+fr:connerie,connerie,fr,2,2,incorrect,example-misses-sense,"Sense is implausibility/nonsense (en ""Absurdity"" vs fr ""Invraisemblance""), but ""C'est une vraie connerie de croire..."" shows ""stupid thing""; es ""estupidez"" also points to stupidity.",incorrect,example-misses-sense,"L'exemple montre une bêtise, une idée stupide, pas une invraisemblance."
+fr:in,in,fr,2,2,incorrect,other,"Definition says the letter is ""ka"" though the lemma is ""in""; translations ""ka"" are wrong; examples are circular nonsense (""in, qui signifie ka"").",incorrect,other,La 9e lettre géorgienne 'in' (ი) n'est pas 'ka'; la définition est fausse et les exemples sont tautologiques (EN/ES n'emploient même pas 'in').
+fr:patron,patron,fr,4,1,correct,,,correct,,
+fr:sujet,sujet,fr,5,2,correct,,,correct,,
+fr:disparaître,disparaître,fr,4,1,correct,,,correct,,
+fr:peine,peine,fr,3,1,correct,,,correct,,
+fr:gâteau,gâteau,fr,5,1,incorrect,forced-word,"""Le gâteau d'argile est un plat traditionnel"" is nonsensical (clay is not a dish).",incorrect,forced-word,Un « gâteau d'argile » présenté comme plat traditionnel n'a pas de sens.
+fr:traître,traître,fr,5,1,correct,,"Minor: ES translation ""traidor"" vs example ""traicionero""; for things ""traicionero"" fits better.",correct,,
+fr:queue,queue,fr,3,1,incorrect,other,"Wrong EN translation: ""cue"" should be ""queue"" or ""pigtail""; ES ""cola"" is weak (coleta).",correct,,translation_en 'cue' devrait être 'queue'.
+fr:billet,billet,fr,1,1,incorrect,other,"Wrong ES translation: ""billete"" is a banknote or ticket in Mexico; a short note is ""nota"" or ""recado"".",correct,,"translation_es 'billete' est faux pour ce sens (nota, esquela)."
+fr:sujet,sujet,fr,1,2,incorrect,example-misses-sense,"Adjective sense, but the example uses ""des sujets"" as a noun.",incorrect,example-misses-sense,"Le sens est adjectival (peuple sujet), l'exemple emploie le nom 'des sujets'."
+fr:fini,fini,fr,5,1,incorrect,example-misses-sense,"Interjection sense but ""c'est fini"" is a predicative phrase, not the interjection ""Fini !"".",incorrect,example-misses-sense,"« c'est fini » est l'adjectif attribut, pas l'interjection (« Fini, les bavardages ! »)."
+fr:stop,stop,fr,3,1,correct,,"Minor: EN ""telegraphic stop"" is an odd gloss for STOP.",correct,,
+fr:porter,porter,fr,4,1,correct,,,correct,,
+fr:serpent,serpent,fr,5,2,correct,,"Minor: ""snake"" would be a closer English translation than ""traitor"".",correct,,
+fr:délicieux,délicieux,fr,3,1,correct,,,correct,,
+fr:dépendre,dépendre,fr,1,1,incorrect,other,"Wrong translations: ""unhang"" is not standard English (take down) and ""desahorcar"" is wrong (descolgar).",correct,,translation_es 'desahorcar' et l'exemple ES sont faux (descolgar).
+fr:votre,votre,fr,2,2,correct,,"Minor: translations give the whole phrase ""Your Eminence""/""Su Eminencia"" instead of ""your""/""su""; ""Eminence"" lacks the accent.",correct,,
+fr:morceau,morceau,fr,3,2,correct,,"Borderline: a piece of fabric is often a cut, separated piece (sense 2), but the example states it is distinct from the rest.",incorrect,example-misses-sense,"Un morceau de tissu vendu séparément est une partie séparée (sens 2), pas une portion non séparée (un morceau de terre, de ciel)."
+fr:serpent,serpent,fr,2,2,correct,,,correct,,
+fr:code,code,fr,5,2,correct,,,correct,,
+fr:embêter,embêter,fr,2,1,correct,,,correct,,
+fr:disparaître,disparaître,fr,5,1,incorrect,near-duplicate,"Same definition as sense 2 (""no longer to be; no longer to exist""); example shows vanishing and EN ""passed away"" mistranslates it.",incorrect,near-duplicate,"Répète le sens 2 (ne plus être, ne plus exister). En plus, l'exemple montre 'devenir introuvable' (sens 4), pas cesser d'exister."
+fr:disparaître,disparaître,fr,2,1,correct,,,correct,,
+fr:fini,fini,fr,2,1,incorrect,example-misses-sense,"Sense is the philosophical ""finite being""; ""Ce personnage fini"" reads as a washed-up character.",incorrect,forced-word,"« personnage fini » se comprend comme 'perdu, usé'; le sens philosophique (être fini, limité) n'est pas montré et la phrase est fausse."
+fr:salut,salut,fr,3,1,correct,,,correct,,
+fr:serpent,serpent,fr,3,2,incorrect,example-misses-sense,"Sense is snakeskin as material; the example is about a live snake's skin being treated; es translation ""serpentón"" is wrong (should be ""piel de serpiente"").",incorrect,example-misses-sense,"L'exemple parle de la peau d'un serpent vivant, pas de 'serpent' désignant la peau (un sac en serpent). translation_es 'serpentón' est faux."
+fr:morceau,morceau,fr,2,2,correct,,,correct,,
+fr:morceau,morceau,fr,5,2,incorrect,forced-word,"""Ce morceau de meuble"" means a fragment of furniture; French says ""ce meuble""; es ""pieza de mueble"" also odd.",incorrect,forced-word,« morceau de meuble » n'est pas naturel pour un meuble entier.
+fr:fond,fond,fr,2,2,incorrect,mistranslated-definition,"fr ""que recouvre l'eau"" = which the water covers; en ""that covers the water"" and es ""que cubre el agua"" invert the meaning.",correct,,
+fr:héros,héros,fr,2,1,correct,,,correct,,
+fr:proposer,proposer,fr,1,1,correct,,,correct,,
+fr:raconter,raconter,fr,2,2,incorrect,example-misses-sense,"Sense is saying things lightly or in bad faith (""qu'est-ce que tu racontes ?""); the example is plain storytelling; es example missing and ""mentir"" is a weak translation.",incorrect,example-misses-sense,"L'exemple montre 'narrer une histoire', pas 'dire avec légèreté ou mauvaise foi' (Qu'est-ce que tu racontes ?). example_es est vide."
+fr:code,code,fr,3,2,correct,,,correct,,
+fr:votre,votre,fr,1,2,correct,,,correct,,
+fr:proposer,proposer,fr,2,1,correct,,,correct,,
