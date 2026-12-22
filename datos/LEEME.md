@@ -75,21 +75,21 @@ Los 40 sentidos en francés de las dos tandas, etiquetados dos veces por el prim
 
 Las dos rondas coinciden en 35 de los 40 sentidos (kappa de Cohen 0.72).
 
-## `reetiquetado_espanol.csv` (60 filas, 11 columnas)
+## `reetiquetado_espanol.csv` (200 filas, 11 columnas)
 
-30 sentidos en español de la calibración y 30 del examen, sorteados al azar y etiquetados otra vez por el primer autor, en una hoja ciega y mezclada. Ninguna cifra usa la segunda ronda en lugar de la primera.
+Los 100 sentidos en español de la calibración y los 100 del examen, etiquetados otra vez por el primer autor en dos hojas ciegas y mezcladas (las primeras 60 filas, sorteadas al azar, y las otras 140). Los resultados usan la primera ronda; con la segunda solo se comprueba si se mantienen.
 
 - `id`, `lemma`, `language`, `sense`; `sample`: `calibration` o `exam`.
 - `verdict_round1`, `reason_round1`, `note_round1` y `verdict_round2`, `reason_round2`, `note_round2`: como en el archivo anterior.
 
-Las dos rondas coinciden en 53 de los 60 sentidos (kappa de Cohen 0.75). Los incorrectos pasan de 5 a 9 en la calibración y de 16 a 15 en el examen.
+Las dos rondas coinciden en 182 de los 200 sentidos (kappa de Cohen 0.81). Los incorrectos pasan de 25 a 36 en la calibración y de 51 a 50 en el examen.
 
 ## Paquete `codigo-y-datos.zip`
 
 Conserva la estructura de carpetas del repositorio del proyecto, de modo que cada programa encuentra sus entradas sin cambios. Contiene:
 
 - Los programas de análisis (carpeta `article-juez/`); el del examen (`pipeline/experiments/judge-exam-300/exam.py`) y el de la comparación por cuantización (`pipeline/experiments/run-976-nimble-yesno-q4/quantization.py`).
-- Los archivos que leen: el análisis, la muestra y las respuestas de los dos jueces de la calibración (`pipeline/experiments/judge-comparison-1103/`), que incluyen las de los sentidos del examen; el plan, las reglas, las hojas y el resultado del examen (`pipeline/experiments/judge-exam-300/`), con la segunda revisión en español (`spanish-recheck/`), las hojas etiquetadas, las notas del juez de rúbrica, las respuestas de Nimble, las señales de cada ejecución, el barrido de umbrales, las configuraciones y metadatos con los identificadores de los modelos, y, de las dos versiones del diccionario, las muestras etiquetadas y los archivos de la ejecución que se usan para explicar su error.
+- Los archivos que leen: el análisis, la muestra y las respuestas de los dos jueces de la calibración (`pipeline/experiments/judge-comparison-1103/`), que incluyen las de los sentidos del examen; el plan, las reglas, las hojas y el resultado del examen (`pipeline/experiments/judge-exam-300/`), con la segunda revisión en español (`spanish-recheck/` y `spanish-recheck-rest/`), las hojas etiquetadas, las notas del juez de rúbrica, las respuestas de Nimble, las señales de cada ejecución, el barrido de umbrales, las configuraciones y metadatos con los identificadores de los modelos, y, de las dos versiones del diccionario, las muestras etiquetadas y los archivos de la ejecución que se usan para explicar su error.
 - Las hojas ciegas en blanco y la guía de etiquetado (`pipeline/experiments/labelling-965/`, y las de las muestras de sentidos publicados).
 - Los archivos de la cadena que definen las instrucciones de los dos jueces y la regla de decisión (`pipeline/src/components/` y `pipeline/src/decision-model-client.ts`), como referencia; no hace falta ejecutarlos.
 - Estos CSV y este archivo.
@@ -102,6 +102,7 @@ python3 article-juez/cifras_diccionario.py
 python3 article-juez/cifras_comparacion.py
 python3 pipeline/experiments/judge-exam-300/exam.py analyse
 python3 pipeline/experiments/judge-exam-300/spanish-recheck/recheck.py analyse
+python3 pipeline/experiments/judge-exam-300/spanish-recheck-rest/recheck_rest.py analyse
 python3 article-juez/cifras_examen.py
 python3 article-juez/cifras_jueces.py
 python3 article-juez/validacion.py

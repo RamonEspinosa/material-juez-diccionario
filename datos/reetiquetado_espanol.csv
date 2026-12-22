@@ -59,3 +59,143 @@ es:siguiente,siguiente,es,1,exam,correct,,,correct,,
 es:yo,yo,es,2,calibration,correct,,,correct,,
 es:cierto,cierto,es,5,calibration,correct,,Menor: al ejemplo ES le falta cerrar la exclamación («¡Cierto que…»). Duda: translation_fr «vraiment» (mejor «certes»).,incorrect,other,example_es abre «¡» y no lo cierra; translation_fr «vraiment» no equivale a este uso (sería «certes» o «en effet»).
 es:punto,punto,es,4,exam,incorrect,other,Error en el ejemplo fr: 'de l' match' debería ser 'du match'.,incorrect,other,Gramática en example_fr: «de l' match» debería ser «du match».
+es:tu,tu,es,1,calibration,correct,,,correct,,
+es:tan,tan,es,4,exam,incorrect,mistranslated-definition,definition_en describe una viruta o tira de madera; el original es un tablero de virutas aglomeradas. translation_en/fr ('wood shaving'/'copeau') también son erróneas.,incorrect,mistranslated-definition,definition_en describe una viruta o tira de madera; es/fr dicen una plancha hecha de virutas unidas con cola. Las traducciones «wood shaving»/«copeau» arrastran el mismo error.
+es:sí,sí,es,1,calibration,correct,,,correct,,
+es:servicio,servicio,es,5,exam,correct,,,correct,,
+es:económico,económico,es,2,calibration,correct,,,correct,,
+es:desde,desde,es,1,calibration,correct,,,correct,,
+es:vivir,vivir,es,5,exam,incorrect,example-misses-sense,"En 'medio de vivir en esta ciudad', 'vivir' es verbo, no el sustantivo (p. ej. 'gente de mal vivir').",incorrect,example-misses-sense,"En «medio de vivir en esta ciudad», «vivir» es verbo, no el sustantivo («un modesto vivir»)."
+es:malo,malo,es,3,exam,incorrect,other,"translation_fr 'mal' es errónea como adjetivo (mauvais, méchant); el propio ejemplo fr usa 'mauvaise'.",incorrect,other,translation_fr «mal» no es el adjetivo; sería «méchant» o «mauvais» (como en example_fr).
+es:español,español,es,3,exam,correct,,,correct,,
+es:llamar,llamar,es,2,exam,correct,,,correct,,
+es:poder,poder,es,5,exam,correct,,,correct,,
+es:sociedad,sociedad,es,2,calibration,correct,,,correct,,
+es:hacer,hacer,es,3,calibration,incorrect,example-misses-sense,"«hacer ejercicio» es hacer = realizar, no «producir un cambio» («lo hizo pedazos»). EN «making exercise» y FR «changer d'activité» están mal.",incorrect,example-misses-sense,"«Hacer ejercicio» es realizar una actividad, no producir un cambio de estado; example_en («making exercise») y example_fr («changer d'activité») tampoco funcionan."
+es:proceso,proceso,es,1,exam,correct,,,correct,,
+es:claro,claro,es,2,calibration,correct,,,correct,,
+es:tanto,tanto,es,2,exam,incorrect,example-misses-sense,"En 'tanto azúcar', 'tanto' es determinante, no el sustantivo 'cantidad determinada' (p. ej. 'un tanto por ciento').",incorrect,example-misses-sense,"En «tanto azúcar» es determinante (so much), no el sustantivo «un tanto» (cantidad determinada)."
+es:conocido,conocido,es,1,calibration,correct,,,correct,,
+es:noticia,noticia,es,2,exam,correct,,,correct,,
+es:pues,pues,es,4,exam,incorrect,other,translation_en/fr 'damn'/'merde' son erróneas; 'pues' no es una palabrota.,incorrect,other,translation_en «damn» y translation_fr «merde» no traducen «pues» (no es una palabrota; sería «well»/«alors»). Además example_es abre «¡» y no lo cierra.
+es:manera,manera,es,2,exam,correct,,,incorrect,mistranslated-definition,"Las tres definiciones difieren: es «modo de la persona», fr «forma en que una persona se expresa», en «forma o estilo de hacer algo»."
+es:después,después,es,2,exam,correct,,,correct,,
+es:recordar,recordar,es,1,exam,correct,,,correct,,
+es:san,san,es,1,calibration,correct,,"Menor: definition_en traduce los nombres («Thomas, Thomasine, Toribius, and Dominic»); Tomé no es Thomasine.",incorrect,mistranslated-definition,definition_en traduce los nombres y pone «Thomasine» (nombre femenino) por «Tomé»; la excepción es fonética y solo vale con los nombres en español.
+es:cambiar,cambiar,es,4,exam,incorrect,mistranslated-definition,"definition_en ('To give something in return for another thing…') describe el trueque, no el intercambio recíproco de gestos, ideas, etc.",incorrect,mistranslated-definition,"definition_en habla de dar algo a cambio de otra cosa de igual o mayor valor (otro sentido); es/fr hablan de intercambiar gestos, ideas o afecto de modo recíproco."
+es:algo,algo,es,2,calibration,correct,,,correct,,
+es:son,son,es,5,calibration,incorrect,forced-word,«El son de hablar de ella» no se dice; son = modo solo va en giros como «en son de paz».,incorrect,forced-word,«El son de hablar de ella» no se dice; este sentido solo aparece en giros como «en son de paz» o «a su son».
+es:razón,razón,es,1,calibration,incorrect,mistranslated-definition,definition_fr dice «par laquelle on distingue la vérité du mensonge»; ES dice que se distingue de la inteligencia de otros animales.,incorrect,mistranslated-definition,definition_fr dice «por la que se distingue la verdad de la mentira»; es/en dicen que es la facultad que distingue a la mente humana de la inteligencia de otros animales.
+es:todavía,todavía,es,3,calibration,correct,,,correct,,
+es:vez,vez,es,4,exam,incorrect,mistranslated-definition,"'Vecera' es una manada de ganado de un vecindario, no 'vecina': definition_en ('Neighbor') y definition_fr ('Voisine') son erróneas. El ejemplo tampoco tiene sentido.",incorrect,mistranslated-definition,«Vecera» (manada de ganado de un vecindario) no es «vecina»; definition_en/fr y las traducciones dicen «neighbor»/«voisine». El ejemplo en español tampoco tiene sentido.
+es:todavía,todavía,es,4,exam,incorrect,example-misses-sense,'Todavía quiere' es temporal ('aún'); el valor concesivo lo aporta 'aunque'.,incorrect,example-misses-sense,"En el ejemplo el valor concesivo lo aporta «aunque»; «todavía» ahí es temporal (sigue queriendo), no «aun cuando». translation_fr «néanmoins» tampoco equivale a «even if»."
+es:tres,tres,es,1,exam,correct,,,correct,,
+es:equipo,equipo,es,2,calibration,correct,,,correct,,
+es:menos,menos,es,2,exam,incorrect,other,"translation_en/fr 'less than'/'moins que' son erróneas para la resta (minus/moins); el ejemplo en ('ten, less than five, equals five') no tiene sentido.",incorrect,other,"translation_en «less than» y translation_fr «moins que» son incorrectas para la resta (sería «minus»/«moins»); example_en no tiene sentido («ten, less than five»)."
+es:conocido,conocido,es,2,exam,correct,,,correct,,
+es:solo,solo,es,1,calibration,correct,,,correct,,
+es:qué,qué,es,2,calibration,incorrect,example-misses-sense,"En «No sé qué hacer» qué es pronombre, no adjetivo («¿qué libro…?»). translation_fr «que» sería «quel»; FR «Je ne sais pas que faire» (quoi faire). definition_en tampoco dice lo mismo.",incorrect,example-misses-sense,"En «No sé qué hacer» «qué» es pronombre, no adjetivo (sería «qué libro», «qué hora»). Además example_fr «Je ne sais pas que faire» es incorrecto («quoi faire»)."
+es:leer,leer,es,1,calibration,correct,,,correct,,
+es:segundo,segundo,es,2,exam,incorrect,mistranslated-definition,definition_fr dice 'le sixième d'une minute' (un sexto); es la sesentava parte ('la soixantième partie').,incorrect,mistranslated-definition,definition_fr dice «le sixième d'une minute» (una sexta parte); es/en dicen la sesentava parte.
+es:equipo,equipo,es,1,exam,incorrect,example-misses-sense,"La definición es 'acción o efecto de equipar', pero el ejemplo (y definition_en/fr) corresponden a 'grupo de personas'.",incorrect,mistranslated-definition,"definition_es dice «Acción o efecto de equipar»; en/fr, las traducciones y el ejemplo hablan de un grupo de personas que trabajan juntas."
+es:se,se,es,4,exam,incorrect,example-misses-sense,'Se dice que…' es 'se' impersonal; el sentido es el anticausativo (p. ej. 'La puerta se abrió'). definition_en dice 'impersonal' donde el original dice 'pronominales'.,incorrect,example-misses-sense,«Se dice que…» es el «se» impersonal; la definición describe el que vuelve intransitivo un verbo transitivo («el vaso se rompió»).
+es:importar,importar,es,2,calibration,correct,,,correct,,
+es:tiempo,tiempo,es,2,exam,correct,,,correct,,
+es:hacer,hacer,es,2,calibration,correct,,,correct,,
+es:valor,valor,es,4,calibration,correct,,,correct,,
+es:segundo,segundo,es,4,exam,correct,,,correct,,
+es:hijo,hijo,es,5,calibration,incorrect,forced-word,«El hijo de esta empresa es un producto…» no se dice así; FR lo traduce literal («Le fils de cette entreprise»).,incorrect,forced-word,«El hijo de esta empresa es un producto» no suena natural; example_fr mezcla «le fils… est un produit».
+es:amor,amor,es,2,calibration,correct,,,correct,,
+es:sin,sin,es,1,calibration,correct,,,correct,,
+es:orden,orden,es,4,exam,correct,,,incorrect,example-misses-sense,"En «la paz y el orden» «orden» se lee como organización, y los ejemplos lo traducen «order»/«ordre», no «peace»/«paix»; la tranquilidad la expresa «paz»."
+es:sino,sino,es,1,exam,incorrect,example-misses-sense,"El ejemplo muestra el 'sino' adversativo (no X, sino Y), no el exclusivo de la definición (p. ej. '¿Quién sino tú?'). definition_en también describe el adversativo.",incorrect,mistranslated-definition,definition_en describe el «sino» que corrige tras una negación («no… sino…»); es/fr describen el uso exclusivo («¿quién sino él?»). El ejemplo también usa el sentido de definition_en.
+es:centro,centro,es,1,calibration,incorrect,forced-word,Oración ilógica: el centro (un punto) no «mide cinco metros».,incorrect,other,El ejemplo no tiene sentido para este significado: un punto medio no «mide» cinco metros.
+es:aún,aún,es,2,calibration,incorrect,example-misses-sense,«Aún siento más dolor…» se lee como todavía (EN «still»); el intensivo sería «siento aún más dolor» (even). «de lo que era antes» está mal construido.,incorrect,other,"translation_en «still» no corresponde a este sentido (sería «even»: «even more»); example_en lo traduce como temporal. En example_es, «de lo que era antes» está mal construido («que antes»)."
+es:centro,centro,es,4,exam,incorrect,example-misses-sense,"'El centro de la mesa' es el centro físico, no 'la parte más importante de un todo'.",incorrect,example-misses-sense,"«El centro de la mesa» es el centro físico (punto medio), no la parte más importante de un todo."
+es:mejor,mejor,es,1,calibration,correct,,"Menor: el ejemplo es superlativo («el mejor», EN «best») y translation_en dice «better».",correct,,
+es:buen,buen,es,1,exam,correct,,,correct,,
+es:mujer,mujer,es,3,exam,correct,,,correct,,
+es:son,son,es,1,calibration,correct,,,correct,,
+es:ver,ver,es,4,calibration,correct,,,correct,,
+es:año,año,es,4,exam,incorrect,example-misses-sense,"'Año de experiencia' es la duración de doce meses, no un período fijado para una actividad (p. ej. 'año escolar').",incorrect,example-misses-sense,"«Año de experiencia» es una duración de doce meses, no una parte fijada del año civil dedicada a una actividad (como «año escolar»)."
+es:largo,largo,es,1,calibration,correct,,,correct,,
+es:internacional,internacional,es,1,exam,correct,,,correct,,
+es:zona,zona,es,1,calibration,correct,,,correct,,
+es:libro,libro,es,2,exam,correct,,,correct,,
+es:las,las,es,3,exam,incorrect,forced-word,"'No, las no quiero verlas hoy' es agramatical y 'las' se refiere a personas concretas; el sentido es el 'las' sin referente (p. ej. 'arreglárselas').",incorrect,example-misses-sense,"En el ejemplo «las» se refiere a personas concretas, no es el uso enfático sin referente («me las pagarás», «arreglárselas»). Además «las no quiero verlas» es agramatical."
+es:donde,donde,es,2,exam,correct,,,correct,,
+es:conocido,conocido,es,3,exam,incorrect,other,translation_fr 'ami' (amigo) contradice la definición; sería 'connaissance'.,incorrect,other,translation_fr «ami» contradice la definición (sin mucha amistad); sería «connaissance». example_fr también dice «ami».
+es:nuevo,nuevo,es,5,calibration,correct,,Menor: translation_en «new hire» y translation_fr «nouvel employé» son sustantivos y dejan fuera «alumno».,incorrect,other,translation_en «new hire» y translation_fr «nouvel employé» son sustantivos y solo cubren al empleado; el adjetivo sería «new»/«nouveau». El ejemplo además usa «el nuevo» como sustantivo.
+es:universidad,universidad,es,3,exam,incorrect,example-misses-sense,"En 'el campus de la universidad', 'universidad' es la institución; el sentido metonímico lo aporta 'campus'.",incorrect,example-misses-sense,"En «el campus de la universidad», «universidad» es la institución; los edificios y terrenos los nombra «campus»."
+es:pues,pues,es,2,calibration,incorrect,forced-word,"«Pues que ya es tarde, …» suena forzado hoy (puesto que, ya que). definition_en traduce «supuesto que» como «supposed that».",incorrect,forced-word,«Pues que ya es tarde» suena arcaico o forzado; hoy se diría «pues ya es tarde» o «puesto que ya es tarde».
+es:tan,tan,es,1,calibration,incorrect,other,"translation_en «so much» y translation_fr «tant» no valen ante adjetivo (so, si); EN «not so much sure» y FR «pas tant sûr» están mal.",incorrect,other,"translation_en «so much» y translation_fr «tant» corresponden a «tanto», no a «tan» (so / si); por eso example_en («not so much sure») y example_fr («pas tant sûr») son incorrectos."
+es:amor,amor,es,5,exam,incorrect,mistranslated-definition,"definition_fr usa 'Dédicace' (dedicatoria) por 'dedicación' (dévouement, application). En el ejemplo fr, 'jardinerie' debería ser 'jardinage' y 'lui aide', 'l'aide'.",incorrect,mistranslated-definition,"definition_fr dice «Dédicace» (dedicatoria), falso amigo de «dedicación» (dévouement). example_fr también tiene errores: «jardinerie» por «jardinage» y «lui aide» por «l'aide»."
+es:aquí,aquí,es,1,calibration,correct,,Menor: definition_fr pone «ou du destinataire» donde ES dice «del que habla o comunica».,incorrect,mistranslated-definition,definition_fr dice «du locuteur ou du destinataire» (el receptor); es/en dicen quien habla o comunica.
+es:saber,saber,es,4,exam,incorrect,other,Error en el ejemplo fr: 'du examen' debería ser 'de l'examen'.,incorrect,other,Gramática en example_fr: «du examen» debería ser «de l'examen».
+es:pasar,pasar,es,4,exam,correct,,,correct,,
+es:luz,luz,es,3,exam,incorrect,example-misses-sense,"En 'la luz del sol', 'luz' tiene el sentido básico; la 'claridad' la expresa otra palabra del ejemplo, que solo parafrasea la definición.",incorrect,example-misses-sense,"En «la luz del sol crea una claridad», «luz» es la luz misma; la claridad (el sentido definido) la nombra otra palabra."
+es:situación,situación,es,2,calibration,correct,,,correct,,
+es:punto,punto,es,2,exam,correct,,,correct,,
+es:encontrar,encontrar,es,4,calibration,incorrect,other,FR «Je me sens toujours que la vie est…» está mal (je trouve que) y translation_fr «se sentir» no vale aquí. El ejemplo ES junta «Siempre» con «en este momento».,incorrect,other,"translation_fr «se sentir» corresponde a «encontrarse», no a «encontrar que…» (sería «trouver»); example_fr «Je me sens toujours que…» es agramatical. En example_es chocan «siempre» y «en este momento»."
+es:antes,antes,es,2,exam,correct,,,correct,,
+es:sitio,sitio,es,3,calibration,incorrect,example-misses-sense,"En «Mi sitio favorito es la casa…» sitio es lugar en general, no casa u hogar. definition_en es la definición general (house, town, website); FR «Mon site préféré» no vale.",incorrect,mistranslated-definition,"definition_en habla de un lugar cualquiera (casa, pueblo o sitio web); es/fr dicen la casa u hogar de alguien. En el ejemplo «sitio» también es «lugar» en general."
+es:libre,libre,es,1,calibration,incorrect,example-misses-sense,"«tiempo libre» es libre = desocupado; la voluntad la expresa «libertad», no libre. definition_en añade «Not occupied».",incorrect,example-misses-sense,"«Tiempo libre» es tiempo no ocupado; el sentido definido (poder decidir por voluntad propia) lo expresa «libertad», no «libre»."
+es:punto,punto,es,1,calibration,correct,,,correct,,
+es:me,me,es,1,exam,correct,,,correct,,
+es:padre,padre,es,1,calibration,correct,,,correct,,
+es:creer,creer,es,1,calibration,correct,,,correct,,
+es:cada,cada,es,3,calibration,correct,,,correct,,
+es:partido,partido,es,4,calibration,correct,,,correct,,
+es:poner,poner,es,5,exam,correct,,,correct,,
+es:local,local,es,3,calibration,correct,,Menor: translation_fr «locaux» está en plural (local).,incorrect,other,translation_fr «locaux» está en plural; debería ser «local» (como en example_fr).
+es:último,último,es,1,exam,correct,,,correct,,
+es:cambiar,cambiar,es,3,calibration,correct,,"La situación es rara (cambiar efectivo por una tarjeta de crédito), pero muestra «cambiar algo por algo».",correct,,
+es:recibir,recibir,es,1,exam,correct,,,correct,,
+es:santo,santo,es,1,calibration,correct,,,correct,,
+es:se,se,es,1,exam,correct,,,correct,,
+es:después,después,es,1,calibration,correct,,,incorrect,near-duplicate,Tal como está (definition_en/fr y ejemplo temporales) repite el sentido 2 de «después» («ocurre más tarde»).
+es:país,país,es,1,calibration,correct,,,correct,,
+es:ya,ya,es,1,calibration,correct,,,correct,,
+es:según,según,es,1,calibration,correct,,,correct,,
+es:mes,mes,es,4,exam,incorrect,example-misses-sense,"En 'el mes pasado', 'mes' es el período de tiempo; el sentido es 'sueldo de un mes' (p. ej. 'cobrar el mes').",incorrect,example-misses-sense,En «el mes pasado» «mes» es el periodo de tiempo; el pago lo nombra «salario».
+es:llevar,llevar,es,4,calibration,incorrect,forced-word,"«No puedo llevar tanto ruido» no suena natural (soportar, aguantar; «llevar bien / mal»).",incorrect,forced-word,«No puedo llevar tanto ruido» no suena natural; se diría «soportar» o «aguantar» (este sentido aparece en «llevar bien/mal algo»).
+es:gobierno,gobierno,es,3,exam,incorrect,example-misses-sense,"'El gobierno del estado' es el órgano de gobierno, no el cargo de gobernador.",incorrect,example-misses-sense,"«El gobierno del estado» es el órgano que gobierna, no el cargo de gobernador."
+es:hacia,hacia,es,1,calibration,correct,,Menor: translation_en «to» sería «toward».,correct,,
+es:mano,mano,es,3,exam,incorrect,other,"translation_fr 'main' es errónea: la manecilla del reloj es 'aiguille'. En definition_fr, 'les compteur kilométrique' no concuerda.",incorrect,other,translation_fr «main» no es la manecilla del reloj (sería «aiguille»); example_fr arrastra el error.
+es:hombre,hombre,es,1,calibration,incorrect,mistranslated-definition,definition_en dice «A male adult human being»; ES y FR dicen individuo de la especie humana. El ejemplo tampoco deja claro el sentido de ser humano.,incorrect,mistranslated-definition,definition_en añade «male adult»; es/fr definen al individuo de la especie humana en general. El ejemplo también se lee como «varón».
+es:casa,casa,es,5,calibration,correct,,"El ejemplo está calcado de la definición, pero muestra el sentido.",incorrect,forced-word,"El ejemplo solo repite la definición y, con «que viven allí», «casa» se lee como el edificio; no es un uso natural de este sentido."
+es:poco,poco,es,1,exam,incorrect,example-misses-sense,"En 'poco interés', 'poco' es determinante, no adverbio (p. ej. 'duerme poco'); además, 'quiero mucho' no es natural.",incorrect,example-misses-sense,"En «poco interés» es determinante/adjetivo, no adverbio («duerme poco»). Además «quiero mucho» queda mal («tengo mucho»)."
+es:empezar,empezar,es,4,exam,incorrect,mistranslated-definition,definition_en ('To begin or commence an action…') no traduce 'Estar al inicio de un objeto largo'.,incorrect,mistranslated-definition,"definition_en dice «comenzar una acción, proceso o estado»; es/fr dicen «estar al inicio de un objeto largo»."
+es:todavía,todavía,es,1,calibration,correct,,,correct,,
+es:decir,decir,es,1,exam,correct,,,correct,,
+es:ganar,ganar,es,2,calibration,incorrect,other,translation_fr «acquérir» y FR «acquérir sa vie» están mal (gagner sa vie). En ES sería «ganarse la vida».,incorrect,other,translation_fr «acquérir» es incorrecta (sería «gagner»; «acquérir sa vie» no existe). En example_es debería ser «ganarse la vida».
+es:fuerza,fuerza,es,5,exam,correct,,,correct,,
+es:calle,calle,es,3,calibration,incorrect,forced-word,El ejemplo es la definición convertida en oración («La calle es la libertad de circular…»); no muestra el uso («poner en la calle»).,incorrect,forced-word,El ejemplo solo repite la definición («la calle es la libertad de…»); nadie usa así la palabra (el sentido aparece en «poner en la calle»).
+es:sentir,sentir,es,5,calibration,incorrect,example-misses-sense,En «me hace sentir» sentir es verbo; el sustantivo sería «el sentir de la gente». definition_en inventa «painful awareness of having done wrong» y translation_fr «ressentir» es verbo.,incorrect,mistranslated-definition,definition_en dice «conciencia dolorosa de haber obrado mal»; es/fr solo dicen «sentimiento». Además el ejemplo usa «sentir» como verbo y translation_fr «ressentir» también es verbo.
+es:comenzar,comenzar,es,2,calibration,correct,,,correct,,
+es:policía,policía,es,1,exam,correct,,,correct,,
+es:presentar,presentar,es,3,calibration,correct,,,correct,,
+es:deber,deber,es,5,calibration,incorrect,forced-word,«La tarea de deber es…» no se dice; el sentido es el de «los deberes».,incorrect,forced-word,«La tarea de deber» no tiene sentido; la palabra está metida a la fuerza (sería «El deber es…» o «los deberes»).
+es:plan,plan,es,1,exam,incorrect,other,Errata en definition_es: 'metódo' debería ser 'método'.,correct,,
+es:fuerza,fuerza,es,4,calibration,correct,,Menor: FR «lui a aidé» debería ser «l'a aidé».,incorrect,other,Gramática en example_fr: «lui a aidé» debería ser «l'a aidé».
+es:según,según,es,3,calibration,incorrect,example-misses-sense,"«Según lo que hiciste ayer» es según = conforme a (sentido 1), no «de la misma manera» («todo quedó según estaba»). EN añade «Likewise».",incorrect,example-misses-sense,"«Según lo que hiciste ayer» significa «conforme a / dependiendo de», no «de la misma manera que» («todo quedó según estaba»)."
+es:parte,parte,es,4,exam,incorrect,example-misses-sense,"'Una parte importante del mapa' es 'porción'; el sentido de 'lugar' (p. ej. 'en alguna parte') lo expresa la palabra 'lugar'. definition_en añade 'on a surface, such as a map'.",incorrect,example-misses-sense,"En el ejemplo el emplazamiento lo nombra «lugar»; «una parte importante del mapa» es «porción», otro sentido."
+es:tan,tan,es,3,calibration,correct,,,correct,,
+es:chico,chico,es,2,exam,incorrect,other,"Los ejemplos en y fr usan barras ('The boy/girl… he/she', 'Le garçon/fille… il/elle'); no son oraciones naturales.",incorrect,other,"example_en y example_fr usan barras («The boy/girl… he/she», «Le garçon/fille… il/elle») y el francés queda agramatical; «el chico» es masculino."
+es:familia,familia,es,2,exam,incorrect,forced-word,El ejemplo solo parafrasea la definición ('la familia se define como un linaje común…'); no es un uso natural de la palabra.,correct,,
+es:todo,todo,es,1,exam,incorrect,forced-word,"'El grupo de estudiantes es todo, sin falta ninguno' no es una oración natural; la palabra está forzada (sería p. ej. 'todo el grupo').",incorrect,forced-word,"«El grupo de estudiantes es todo, sin falta ninguno» no es una oración natural ni gramatical (sería «Todo el grupo está presente»)."
+es:preguntar,preguntar,es,1,exam,incorrect,other,"El ejemplo en traduce 'por favor' como 'for a favor' (sería 'please'), lo que cambia el sentido a 'pedir un favor'.",incorrect,other,"example_en traduce «por favor» como «for a favor», lo que cambia el sentido a «pedir»; example_fr duplica el pronombre («lui demander à ton ami»)."
+es:medio,medio,es,5,exam,correct,,,correct,,
+es:bueno,bueno,es,3,exam,correct,,,correct,,
+es:mantener,mantener,es,2,calibration,correct,,Menor: EN «maintain the house clean» sería «keep the house clean».,correct,,
+es:mucho,mucho,es,4,exam,incorrect,example-misses-sense,"En 'mucho tiempo', 'mucho' es determinante, no pronombre (p. ej. 'No pido mucho').",incorrect,example-misses-sense,"En «mucho tiempo» es determinante/adjetivo, no pronombre («no tengo mucho»)."
+es:vivir,vivir,es,3,calibration,incorrect,example-misses-sense,"«vivir en el campo» es vivir = residir, no «permanecer haciendo o siendo algo» («vive quejándose»). definition_en y definition_fr lo cambian a permanecer en un lugar.",incorrect,mistranslated-definition,definition_fr dice «permanecer en un lugar»; es dice «permanecer haciendo o siendo algo» («vive quejándose»). El ejemplo usa «vivir» como residir.
+es:fuerte,fuerte,es,4,exam,correct,,,correct,,
+es:actividad,actividad,es,3,calibration,correct,,,correct,,
+es:empresa,empresa,es,1,calibration,correct,,,correct,,
+es:niño,niño,es,2,exam,incorrect,mistranslated-definition,definition_fr y translation_fr ('enfant gâté' = niño mimado) no equivalen a 'adulto de mentalidad pueril o inmadura'.,incorrect,other,"translation_fr «enfant gâté» significa niño mimado, no adulto inmaduro (sería «gamin» o «enfant»); definition_fr introduce el mismo matiz."
+es:pasado,pasado,es,1,calibration,correct,,,correct,,
+es:tomar,tomar,es,4,exam,correct,,,correct,,
+es:cuanto,cuanto,es,2,exam,incorrect,example-misses-sense,"En 'cuanto dinero', 'cuanto' es determinante, no pronombre (p. ej. 'Cuanto tengo es tuyo').",incorrect,example-misses-sense,"En «cuanto dinero tienes» es determinante/adjetivo, no pronombre («te daré cuanto quieras»)."
+es:nuevo,nuevo,es,2,exam,correct,,,correct,,
+es:mañana,mañana,es,1,calibration,correct,,,correct,,
