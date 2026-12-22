@@ -40,11 +40,11 @@ El error de lo publicado de una regla es la suma de `weight` de sus filas public
 
 ## `etiquetas_tandas.csv` (120 filas, 47 columnas)
 
-Los 120 sentidos de las dos tandas de la prueba previa, con la etiqueta del primer autor y lo que decidió cada juez. Fuentes: las hojas etiquetadas de la ejecución de origen y de la segunda tanda, las notas y señales de la ejecución de origen y las respuestas guardadas de Nimble; ningún modelo se volvió a llamar.
+Los 120 sentidos de las dos tandas de la prueba piloto, con la etiqueta del primer autor y lo que decidió cada juez. Fuentes: las hojas etiquetadas de la ejecución de origen y de la segunda tanda, las notas y señales de la ejecución de origen y las respuestas guardadas de Nimble; ningún modelo se volvió a llamar.
 
 - `sample`: tanda, `1` o `2`.
 - Columnas comunes (de `id` a `note`).
-- `weight`: peso de la cadena (posestratificación por idioma y decisión del juez de rúbrica), el que usan todas las cifras de la prueba previa.
+- `weight`: peso de la cadena (posestratificación por idioma y decisión del juez de rúbrica), el que usan todas las cifras de la prueba piloto.
 - `reached_judge`: `1` si el sentido llegó al juez (98 filas); `0` si lo retuvieron los filtros automáticos previos (22 filas), en cuyo caso cuenta como retenido para todos los jueces.
 - `generated_definition`: `1` si la definición en el idioma de la entrada la escribió el modelo (entonces la nota E13 también decide); `0` si viene del diccionario. Es `0` en las 120 filas.
 - `rubric_E13`, `rubric_E14`, `rubric_E15`, `rubric_E16`, `rubric_E17`, `rubric_E26`, `rubric_E28`: notas de 1 a 5 del juez de rúbrica (Qwen3.5 9B, Q4_K_M); vacías si el sentido no llegó al juez.
@@ -54,7 +54,7 @@ Los 120 sentidos de las dos tandas de la prueba previa, con la etiqueta del prim
 - `nimble_rubric_q4_published`, `nimble_rubric_q8_published`: `1` si lo publicó Nimble calificando con la rúbrica, a 4 u 8 bits.
 - `nimble_yesno_q4_published_t0015`: `1` si lo publicó Nimble con sus preguntas de sí o no a 4 bits (umbral 0.015).
 
-Con estas columnas se recalculan las tasas de la prueba previa: por ejemplo, el error de lo publicado de una regla es la suma de `weight` de las filas publicadas con `verdict = incorrect` dividida entre la suma de `weight` de las filas publicadas (21 de 75 y 28.0 % para el juez generador; 10 de 57 y 17.3 % para el de decisión con 0.015; 3 de 27 y 10.9 % con 0.01).
+Con estas columnas se recalculan las tasas de la prueba piloto: por ejemplo, el error de lo publicado de una regla es la suma de `weight` de las filas publicadas con `verdict = incorrect` dividida entre la suma de `weight` de las filas publicadas (21 de 75 y 28.0 % para el juez generador; 10 de 57 y 17.3 % para el de decisión con 0.015; 3 de 27 y 10.9 % con 0.01).
 
 ## `versiones_posteriores.csv` (330 filas, 20 columnas)
 
