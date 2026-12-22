@@ -1,6 +1,6 @@
 # Datos y código del material complementario
 
-Este archivo acompaña al material complementario del artículo «¿Juzgar mejor o publicar menos? Lo que aprendimos al poner a una IA a revisar un diccionario». Describe los datos de evaluación anonimizados (carpeta `article-juez/submission/datos/`) y el paquete `codigo-y-datos.zip`, que contiene los programas de análisis con los archivos de entrada que leen. Los datos no contienen nombres, correos ni rutas de ninguna máquina; las etiquetas se identifican solo como etiquetas del primer autor. Los nombres propios que aparecen en algunos ejemplos los escribió el modelo generador.
+Este archivo acompaña al material complementario del artículo «¿Juzgar mejor o publicar menos? Lo que aprendimos al poner a una IA a revisar un diccionario». Describe los datos de evaluación anonimizados (carpeta `article-juez/submission/datos/`) y el paquete `codigo-y-datos.zip`, que contiene los programas de análisis con los archivos de entrada que leen y las tres figuras del artículo en PNG y EPS (carpeta `figuras/`). Los datos no contienen nombres, correos ni rutas de ninguna máquina; las etiquetas se identifican solo como etiquetas del primer autor. Los nombres propios que aparecen en algunos ejemplos los escribió el modelo generador.
 
 En las columnas y en los programas, el *juez generativo* del artículo es `rubric` (juez de rúbrica) y el *juez de decisión* es `nimble` (Nimble).
 
