@@ -1,0 +1,61 @@
+id,lemma,language,sense,sample,verdict_round1,reason_round1,note_round1,verdict_round2,reason_round2,note_round2
+es:le,le,es,1,calibration,incorrect,other,translation_en «them» y EN «I give the book to them» no traducen «le… a mi amigo» (him / to my friend). FR «Je lui donne le livre à mon ami» duplica el complemento.,incorrect,other,translation_en «them» es plural; «le» es singular (him/her). Además example_en no coincide con example_es («a mi amigo») y example_fr duplica «lui… à mon ami».
+es:empezar,empezar,es,1,calibration,correct,,,correct,,
+es:acuerdo,acuerdo,es,1,calibration,correct,,,correct,,
+es:recibir,recibir,es,2,calibration,correct,,,incorrect,forced-word,«Recibir todos mis libros» dicho de una caja no suena natural; se diría «contener» o «para que quepan».
+es:morir,morir,es,3,exam,correct,,,correct,,
+es:futuro,futuro,es,1,exam,incorrect,example-misses-sense,"En 'El futuro de la humanidad', 'futuro' es sustantivo, no adjetivo (p. ej. 'las generaciones futuras').",incorrect,example-misses-sense,"La entrada es adjetivo, pero en el ejemplo «el futuro» es sustantivo; translation_fr «avenir» también es sustantivo."
+es:centro,centro,es,5,calibration,correct,,,correct,,
+es:varios,varios,es,1,calibration,correct,,,correct,,
+es:mundo,mundo,es,5,calibration,correct,,,correct,,
+es:contra,contra,es,1,exam,correct,,,correct,,
+es:relación,relación,es,1,calibration,correct,,,correct,,
+es:lista,lista,es,1,exam,incorrect,mistranslated-definition,"definition_fr está incompleta: falta el núcleo ('Morceau de papier, de toile…') y añade 'découpée dans un matériau plus large'.",incorrect,mistranslated-definition,definition_fr no nombra el objeto (solo «longue et étroite») y añade que está recortada de un material más ancho; no dice lo mismo que es/en.
+es:dinero,dinero,es,2,calibration,incorrect,mistranslated-definition,definition_fr traduce «Bien que se usa…» (bien = sustantivo) como «Bien que…» (aunque).,incorrect,mistranslated-definition,definition_fr traduce «Bien que…» (un bien) como la conjunción francesa «bien que» (aunque); cambia el sentido de la definición.
+es:dado,dado,es,4,calibration,incorrect,example-misses-sense,"«el resultado es dado y no se puede cambiar» es dado = fijo, lo contrario de hipotético («dado el caso»). EN y FR dicen «hypothetical… cannot be changed», que no tiene sentido.",incorrect,example-misses-sense,"En el ejemplo «dado» significa fijo o determinado, lo contrario de hipotético."
+es:sistema,sistema,es,1,calibration,correct,,,correct,,
+es:verdad,verdad,es,4,calibration,incorrect,example-misses-sense,"«La verdad es que…» es la muletilla (sinceramente), no una proposición innegable («una verdad matemática»).",incorrect,example-misses-sense,"«La verdad es que…» es el uso general (muletilla), no una proposición que no se puede negar."
+es:razón,razón,es,4,calibration,correct,,,correct,,
+es:personal,personal,es,5,exam,incorrect,other,"translation_fr 'personnel' es errónea (sería 'faute personnelle'); 'a sifflé un contact personnel' no es natural. Además, en baloncesto suele decirse 'una personal' (femenino).",incorrect,other,"translation_fr «personnel» no significa falta (sería «faute personnelle»); además en español se dice «una personal», no «un personal»."
+es:contra,contra,es,5,calibration,correct,,,incorrect,mistranslated-definition,"definition_es es solo «¡Coño!»; en y fr son explicaciones distintas entre sí (fr: «mots de remplissage», indignación o alivio; en: sorpresa o frustración leve)."
+es:para,para,es,5,exam,correct,,,correct,,
+es:problema,problema,es,1,calibration,correct,,,correct,,
+es:ellos,ellos,es,1,exam,correct,,,correct,,
+es:antes,antes,es,5,exam,incorrect,example-misses-sense,"'Antes de la nuestra' es locución prepositiva, no el adjetivo (p. ej. 'el día antes'). definition_en lo define como verbo y el ejemplo fr 'précédente à la nôtre' es agramatical.",incorrect,forced-word,"«La casa antes de la nuestra» suena forzado (se diría «anterior a la nuestra»); además ahí es «antes de», no adjetivo."
+es:lugar,lugar,es,5,exam,incorrect,forced-word,'Lugar es una ciudad pequeña…' usa la palabra como si fuera un nombre propio; no ilustra el sentido de 'población pequeña'.,incorrect,forced-word,«Lugar» se usa como si fuera el nombre propio de una ciudad; no muestra el significado.
+es:aire,aire,es,3,calibration,correct,,,correct,,
+es:general,general,es,1,exam,correct,,,correct,,
+es:cuando,cuando,es,1,exam,correct,,,correct,,
+es:por,por,es,2,calibration,correct,,,correct,,
+es:cabeza,cabeza,es,1,exam,incorrect,other,El ejemplo fr mezcla 'tu' y 'vous': 'Dors… pour bien vous reposer'.,incorrect,other,Gramática en example_fr: mezcla tu y vous («Dors… vous reposer»; debería ser «te reposer»).
+es:tarde,tarde,es,3,exam,incorrect,other,El ejemplo es incoherente ('Preparamos la cena porque ya pasó la tarde y no hay hambre'); translation_en 'evening' debería ser 'afternoon'.,incorrect,other,translation_en «evening» no corresponde a la definición (entre almuerzo y cena = «afternoon»; fr dice «après-midi»). El ejemplo además es incoherente.
+es:era,era,es,1,exam,incorrect,other,"Error de contenido: el Cretácico es un período, no una era ('El periodo Cretácico es una era…').",correct,,
+es:mano,mano,es,4,calibration,correct,,,correct,,
+es:era,era,es,4,exam,correct,,,incorrect,other,translation_fr «potager» es un huerto entero y solo de hortalizas; para un cuadro de tierra sería «planche» o «plate-bande».
+es:tomar,tomar,es,5,exam,incorrect,example-misses-sense,"'Tomar la noticia' no es el uso con nombres como fuerza, aliento o libertad (p. ej. 'tomar aliento'). Errata en definition_es: 'semejanIes'.",incorrect,example-misses-sense,"«Tomar la noticia con alegría» es otro significado (recibir algo de cierta manera); el definido es el de «tomar fuerza, aliento…»."
+es:cara,cara,es,5,calibration,correct,,,correct,,
+es:esperar,esperar,es,4,calibration,correct,,,incorrect,forced-word,«No puedo esperar en ti» suena forzado en un contexto cotidiano; se diría «confiar en ti».
+es:verdad,verdad,es,3,exam,incorrect,example-misses-sense,"'La verdad… es que' es el sentido corriente de 'verdad', no 'propiedad de mantenerse siempre igual'.",incorrect,example-misses-sense,"«La verdad de este material es que…» se lee como «lo cierto», no como estabilidad o inmutabilidad."
+es:nombre,nombre,es,2,exam,correct,,,correct,,
+es:nunca,nunca,es,1,calibration,correct,,,correct,,
+es:pasar,pasar,es,2,calibration,correct,,,correct,,
+es:recordar,recordar,es,3,calibration,correct,,,correct,,
+es:usar,usar,es,3,calibration,correct,,,correct,,
+es:hasta,hasta,es,5,calibration,correct,,,correct,,
+es:bajo,bajo,es,4,calibration,incorrect,other,translation_fr «sous» es la preposición; FR «a trouvé un profond sous le lit du fleuve» no tiene sentido. EN «a deep depth» también queda raro.,incorrect,other,"translation_fr «sous» es la preposición «debajo de», no el sustantivo; example_fr no tiene sentido («un profond sous le lit»)."
+es:sistema,sistema,es,4,exam,incorrect,example-misses-sense,'Sistema político' es el sentido general; aquí se pide 'el sistema' como aparato del Estado (p. ej. 'luchar contra el sistema'). El ejemplo en dice 'establishment' y el fr 'système politique'.,incorrect,example-misses-sense,"«Sistema político» es el significado general (como «sistema educativo» en el sentido 1), no «el sistema» como aparato del Estado."
+es:grupo,grupo,es,5,exam,incorrect,other,"translation_en/fr 'team'/'équipe' son erróneas (en una prueba deportiva es 'group, pack' / 'groupe, peloton'); el ejemplo tampoco muestra que se hayan separado de los demás.",incorrect,other,"translation_en «team» y translation_fr «équipe» son incorrectas: es un grupo o pelotón de corredores («group/pack», «groupe/peloton»). El ejemplo tampoco muestra que se separaron de los demás."
+es:solo,solo,es,2,exam,incorrect,example-misses-sense,"'Solo quiero una pizza' usa el adverbio ('solamente'), no el adjetivo (p. ej. 'café solo', 'una sola vez'). definition_en también describe el adverbio.",incorrect,example-misses-sense,"En «Solo quiero una pizza» es adverbio (solamente), no adjetivo."
+es:entrar,entrar,es,1,exam,correct,,,correct,,
+es:decir,decir,es,2,exam,incorrect,near-duplicate,"Tal como está, repite decir (sentido 1): definition_en 'To state or express' y el ejemplo no muestran el matiz de 'asegurar, sostener, opinar'.",correct,,
+es:el,el,es,2,exam,correct,,,correct,,
+es:dar,dar,es,1,exam,correct,,,correct,,
+es:volver,volver,es,3,calibration,correct,,"El ejemplo usa la perífrasis «volver a + infinitivo», pero se entiende como retomar el tema.",correct,,
+es:mi,mi,es,1,calibration,correct,,,correct,,
+es:pensar,pensar,es,2,exam,correct,,,correct,,
+es:con,con,es,1,exam,correct,,,correct,,
+es:a,a,es,4,exam,incorrect,other,El ejemplo fr omite 'a mi madre' (no aparece 'à') y cambia el tiempo verbal.,incorrect,other,example_es está incompleta (falta el objeto directo de «regalo») y example_fr no traduce «a mi madre» (no aparece «à»); los tres ejemplos no coinciden.
+es:siguiente,siguiente,es,1,exam,correct,,,correct,,
+es:yo,yo,es,2,calibration,correct,,,correct,,
+es:cierto,cierto,es,5,calibration,correct,,Menor: al ejemplo ES le falta cerrar la exclamación («¡Cierto que…»). Duda: translation_fr «vraiment» (mejor «certes»).,incorrect,other,example_es abre «¡» y no lo cierra; translation_fr «vraiment» no equivale a este uso (sería «certes» o «en effet»).
+es:punto,punto,es,4,exam,incorrect,other,Error en el ejemplo fr: 'de l' match' debería ser 'du match'.,incorrect,other,Gramática en example_fr: «de l' match» debería ser «du match».

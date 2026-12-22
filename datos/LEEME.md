@@ -16,13 +16,24 @@ Todos los CSV están en UTF-8, separados por comas, con fila de encabezados. Los
 - `reason`: vacío si `correct`; si `incorrect`, uno de `example-misses-sense`, `forced-word`, `mistranslated-definition`, `near-duplicate`, `wrong-topic` u `other` (definiciones en la guía de etiquetado del material complementario).
 - `note`: nota libre del etiquetador, en inglés o en español.
 
+## `etiquetas_examen.csv` (300 filas, 42 columnas)
+
+Los 300 sentidos del examen, nuevos y distintos de los de la calibración, de la segunda versión del diccionario en su primer intento, con la etiqueta a ciegas del primer autor y lo que decidió cada juez. Las reglas y la prueba principal quedaron escritas antes de etiquetarlos (`pipeline/experiments/judge-exam-300/PLAN.md`).
+
+- Columnas comunes (de `id` a `note`).
+- `seen_before`: `1` si el primer autor ya había etiquetado el mismo texto en una muestra de sentidos publicados (16 filas).
+- `weight`: peso de diseño, el inverso de la probabilidad de que el sentido entrara en el examen.
+- `rubric_*`, `nimble_q8_*`, `rubric_published`, `nimble_published_t0015` y `nimble_published_t001`: como en `etiquetas_tandas.csv`.
+
+El error de lo publicado se calcula como en el archivo siguiente (99 de 256 y 37.6 % para el juez generador; 42 de 159 y 26.7 % para el de decisión con 0.015; 17 de 74 y 23.7 % con 0.01). La AUC de la prueba principal usa, para el juez de decisión, la mayor de `nimble_q8_E14` y `nimble_q8_E14_fit` y, para el generador, la suma de sus notas sin `rubric_E28`.
+
 ## `etiquetas_comparacion.csv` (300 filas, 42 columnas)
 
-Los 300 sentidos de la comparación principal, de la segunda versión del diccionario en su primer intento, con la etiqueta a ciegas del primer autor y lo que decidió cada juez.
+Los 300 sentidos de la calibración, de la segunda versión del diccionario en su primer intento, con la etiqueta a ciegas del primer autor y lo que decidió cada juez.
 
 - Columnas comunes (de `id` a `note`).
 - `inclusion_probability`: probabilidad exacta de que el sentido entrara en la muestra, en sus dos fases.
-- `weight`: su inverso, el peso de diseño que usan todas las cifras de la comparación principal.
+- `weight`: su inverso, el peso de diseño que usan todas las cifras de la calibración.
 - `rubric_*`, `nimble_q8_*`, `rubric_published`, `nimble_published_t0015` y `nimble_published_t001`: como en `etiquetas_tandas.csv`.
 
 El error de lo publicado de una regla es la suma de `weight` de sus filas publicadas con `verdict = incorrect` entre la suma de `weight` de sus filas publicadas (61 de 244 y 27.3 % para el juez generador; 23 de 158 y 15.6 % para el de decisión con 0.015; 11 de 96 y 11.4 % con 0.01).
@@ -64,12 +75,21 @@ Los 40 sentidos en francés de las dos tandas, etiquetados dos veces por el prim
 
 Las dos rondas coinciden en 35 de los 40 sentidos (kappa de Cohen 0.72).
 
+## `reetiquetado_espanol.csv` (60 filas, 11 columnas)
+
+30 sentidos en español de la calibración y 30 del examen, sorteados al azar y etiquetados otra vez por el primer autor, en una hoja ciega y mezclada. Ninguna cifra usa la segunda ronda en lugar de la primera.
+
+- `id`, `lemma`, `language`, `sense`; `sample`: `calibration` o `exam`.
+- `verdict_round1`, `reason_round1`, `note_round1` y `verdict_round2`, `reason_round2`, `note_round2`: como en el archivo anterior.
+
+Las dos rondas coinciden en 53 de los 60 sentidos (kappa de Cohen 0.75). Los incorrectos pasan de 5 a 9 en la calibración y de 16 a 15 en el examen.
+
 ## Paquete `codigo-y-datos.zip`
 
 Conserva la estructura de carpetas del repositorio del proyecto, de modo que cada programa encuentra sus entradas sin cambios. Contiene:
 
-- Los programas de análisis (carpeta `article-juez/`) y el de la comparación por cuantización (`pipeline/experiments/run-976-nimble-yesno-q4/quantization.py`).
-- Los archivos que leen: el análisis, la muestra y las respuestas de los dos jueces de la comparación principal (`pipeline/experiments/judge-comparison-1103/`), las hojas etiquetadas, las notas del juez de rúbrica, las respuestas de Nimble, las señales de cada ejecución, el barrido de umbrales, las configuraciones y metadatos con los identificadores de los modelos, y, de las dos versiones del diccionario, las muestras etiquetadas y los archivos de la ejecución que se usan para explicar su error.
+- Los programas de análisis (carpeta `article-juez/`); el del examen (`pipeline/experiments/judge-exam-300/exam.py`) y el de la comparación por cuantización (`pipeline/experiments/run-976-nimble-yesno-q4/quantization.py`).
+- Los archivos que leen: el análisis, la muestra y las respuestas de los dos jueces de la calibración (`pipeline/experiments/judge-comparison-1103/`), que incluyen las de los sentidos del examen; el plan, las reglas, las hojas y el resultado del examen (`pipeline/experiments/judge-exam-300/`), con la segunda revisión en español (`spanish-recheck/`), las hojas etiquetadas, las notas del juez de rúbrica, las respuestas de Nimble, las señales de cada ejecución, el barrido de umbrales, las configuraciones y metadatos con los identificadores de los modelos, y, de las dos versiones del diccionario, las muestras etiquetadas y los archivos de la ejecución que se usan para explicar su error.
 - Las hojas ciegas en blanco y la guía de etiquetado (`pipeline/experiments/labelling-965/`, y las de las muestras de sentidos publicados).
 - Los archivos de la cadena que definen las instrucciones de los dos jueces y la regla de decisión (`pipeline/src/components/` y `pipeline/src/decision-model-client.ts`), como referencia; no hace falta ejecutarlos.
 - Estos CSV y este archivo.
@@ -80,6 +100,9 @@ Para volver a calcular las cifras basta Python 3.12 sin paquetes externos. Desde
 python3 article-juez/recalcular_comparacion.py
 python3 article-juez/cifras_diccionario.py
 python3 article-juez/cifras_comparacion.py
+python3 pipeline/experiments/judge-exam-300/exam.py analyse
+python3 pipeline/experiments/judge-exam-300/spanish-recheck/recheck.py analyse
+python3 article-juez/cifras_examen.py
 python3 article-juez/cifras_jueces.py
 python3 article-juez/validacion.py
 python3 article-juez/reetiquetado/kappa.py
@@ -89,6 +112,6 @@ python3 article-juez/figuras/datos_umbral.py
 (cd article-juez && python3 make_material.py --solo-datos)
 ```
 
-`recalcular_comparacion.py` repite desde los datos el análisis de la comparación principal y termina con error si alguna cifra no es la de `judge-comparison-1103/metrics.json`. `cifras_diccionario.py` calcula de dónde sale el error del diccionario publicado. Los dos imprimen además las tablas del material complementario.
+`recalcular_comparacion.py` repite desde los datos el análisis de la calibración y termina con error si alguna cifra no es la de `judge-comparison-1103/metrics.json`. `cifras_diccionario.py` calcula de dónde sale el error del diccionario publicado. `exam.py analyse` repite el análisis del examen, y `cifras_examen.py` comprueba sus coberturas, errores y AUC desde las etiquetas. Los programas `cifras_diccionario.py`, `cifras_examen.py` y `recalcular_comparacion.py` imprimen además las tablas del material complementario.
 
-Los demás programas escriben sus resultados junto a sí mismos (archivos `cifras_*.tex` con las cifras del artículo como macros de LaTeX, y CSV y JSON con las tablas) y se detienen con un mensaje si alguna comprobación interna falla. Los resultados son deterministas: los remuestreos usan semillas fijas. `figuras/figura_igual_cobertura.py` dibuja la Figura 2 a partir de `judge-comparison-1103/metrics.json` y `figuras/figura_versiones.py`, la Figura 3; los dos necesitan además `matplotlib`.
+Los demás programas escriben sus resultados junto a sí mismos (archivos `cifras_*.tex` con las cifras del artículo como macros de LaTeX, y CSV y JSON con las tablas) y se detienen con un mensaje si alguna comprobación interna falla. Los resultados son deterministas: los remuestreos usan semillas fijas. `figuras/figura_igual_cobertura.py` dibuja la Figura 2 a partir de `judge-exam-300/metrics.json` y `figuras/figura_versiones.py`, la Figura 3; los dos necesitan además `matplotlib`.
