@@ -2,7 +2,7 @@
 
 Este archivo acompaña al material complementario del artículo «¿Juzgar mejor o publicar menos? Lo que aprendimos al poner a una IA a revisar un diccionario». Describe los datos de evaluación anonimizados (carpeta `article-juez/submission/datos/`) y el paquete `codigo-y-datos.zip`, que contiene los programas de análisis con los archivos de entrada que leen. Los datos no contienen nombres, correos ni rutas de ninguna máquina; las etiquetas se identifican solo como etiquetas del primer autor. Los nombres propios que aparecen en algunos ejemplos los escribió el modelo generador.
 
-En las columnas y en los programas, el *juez generador* del artículo es `rubric` (juez de rúbrica) y el *juez de decisión* es `nimble` (Nimble).
+En las columnas y en los programas, el *juez generativo* del artículo es `rubric` (juez de rúbrica) y el *juez de decisión* es `nimble` (Nimble).
 
 Todos los CSV están en UTF-8, separados por comas, con fila de encabezados. Los valores de las columnas que vienen de las hojas de etiquetado (por ejemplo `verdict` y `reason`) conservan los códigos en inglés de esas hojas. Los escribe `article-juez/make_material.py`, que se detiene si los datos exportados no reproducen las cifras del artículo (recuentos y tasas ponderadas de cada regla, tasa ponderada de cada muestra de sentidos publicados y acuerdo bruto del reetiquetado).
 
@@ -25,7 +25,7 @@ Los 300 sentidos del examen, nuevos y distintos de los de la calibración, de la
 - `weight`: peso de diseño, el inverso de la probabilidad de que el sentido entrara en el examen.
 - `rubric_*`, `nimble_q8_*`, `rubric_published`, `nimble_published_t0015` y `nimble_published_t001`: como en `etiquetas_tandas.csv`.
 
-El error de lo publicado se calcula como en el archivo siguiente (99 de 256 y 37.6 % para el juez generador; 42 de 159 y 26.7 % para el de decisión con 0.015; 17 de 74 y 23.7 % con 0.01). La AUC de la prueba principal usa, para el juez de decisión, la mayor de `nimble_q8_E14` y `nimble_q8_E14_fit` y, para el generador, la suma de sus notas sin `rubric_E28`.
+El error de lo publicado se calcula como en el archivo siguiente (99 de 256 y 37.6 % para el juez generativo; 42 de 159 y 26.7 % para el de decisión con 0.015; 17 de 74 y 23.7 % con 0.01). La AUC de la prueba principal usa, para el juez de decisión, la mayor de `nimble_q8_E14` y `nimble_q8_E14_fit` y, para el juez generativo, la suma de sus notas sin `rubric_E28`.
 
 ## `etiquetas_comparacion.csv` (300 filas, 42 columnas)
 
@@ -36,7 +36,7 @@ Los 300 sentidos de la calibración, de la segunda versión del diccionario en s
 - `weight`: su inverso, el peso de diseño que usan todas las cifras de la calibración.
 - `rubric_*`, `nimble_q8_*`, `rubric_published`, `nimble_published_t0015` y `nimble_published_t001`: como en `etiquetas_tandas.csv`.
 
-El error de lo publicado de una regla es la suma de `weight` de sus filas publicadas con `verdict = incorrect` entre la suma de `weight` de sus filas publicadas (61 de 244 y 27.3 % para el juez generador; 23 de 158 y 15.6 % para el de decisión con 0.015; 11 de 96 y 11.4 % con 0.01).
+El error de lo publicado de una regla es la suma de `weight` de sus filas publicadas con `verdict = incorrect` entre la suma de `weight` de sus filas publicadas (61 de 244 y 27.3 % para el juez generativo; 23 de 158 y 15.6 % para el de decisión con 0.015; 11 de 96 y 11.4 % con 0.01).
 
 ## `etiquetas_tandas.csv` (120 filas, 47 columnas)
 
@@ -54,7 +54,7 @@ Los 120 sentidos de las dos tandas de la prueba piloto, con la etiqueta del prim
 - `nimble_rubric_q4_published`, `nimble_rubric_q8_published`: `1` si lo publicó Nimble calificando con la rúbrica, a 4 u 8 bits.
 - `nimble_yesno_q4_published_t0015`: `1` si lo publicó Nimble con sus preguntas de sí o no a 4 bits (umbral 0.015).
 
-Con estas columnas se recalculan las tasas de la prueba piloto: por ejemplo, el error de lo publicado de una regla es la suma de `weight` de las filas publicadas con `verdict = incorrect` dividida entre la suma de `weight` de las filas publicadas (21 de 75 y 28.0 % para el juez generador; 10 de 57 y 17.3 % para el de decisión con 0.015; 3 de 27 y 10.9 % con 0.01).
+Con estas columnas se recalculan las tasas de la prueba piloto: por ejemplo, el error de lo publicado de una regla es la suma de `weight` de las filas publicadas con `verdict = incorrect` dividida entre la suma de `weight` de las filas publicadas (21 de 75 y 28.0 % para el juez generativo; 10 de 57 y 17.3 % para el de decisión con 0.015; 3 de 27 y 10.9 % con 0.01).
 
 ## `versiones_posteriores.csv` (330 filas, 20 columnas)
 
